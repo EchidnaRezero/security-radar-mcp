@@ -1,0 +1,308 @@
+{
+  "updated_at": "2026-12-11T15:47:15Z",
+  "items": [
+    {
+      "id": "CVE-2026-136858",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "teamcity"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "JetBrains TeamCity — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-136858"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "fortianalyzer-and-fortimanager"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-147577"
+    },
+    {
+      "id": "CVE-2026-0342",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "pan-os"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-0342"
+    },
+    {
+      "id": "CVE-2026-105519",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "windows"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Microsoft Windows Improper Resolution of Path Equivalence Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-105519"
+    },
+    {
+      "id": "CVE-2026-23871",
+      "recorded_at": "2026-12-09",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "whatsapp"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Meta Platforms WhatsApp Improper Input Validation Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-23871"
+    },
+    {
+      "id": "CVE-2026-52910",
+      "recorded_at": "2026-12-09",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "kernel"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Linux Kernel BPF Reuseport Race Condition Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-52910"
+    },
+    {
+      "id": "CVE-2026-144435",
+      "recorded_at": "2026-12-09",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "ai-guardrails-and-red-team"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-144435"
+    },
+    {
+      "id": "CVE-2026-131530",
+      "recorded_at": "2026-12-09",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "secure-email-gateway"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 공식 패치 확인",
+      "title": "Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-131530"
+    },
+    {
+      "id": "NEWS-2026-12-11-17102",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "news",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "기사 및 벤더 공식 공지 확인",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "plain_impact_ko": "보안 속보로 올라온 고위험 취약점입니다. 방치 시 서버 침투나 중요 정보 유출 위험이 있습니다.",
+      "action_ko": "링크의 최신 패치 버전 또는 임시 차단 조치를 확인해 적용하세요.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "id": "NEWS-2026-12-10-35130",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "news",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "기사 및 벤더 공식 공지 확인",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "plain_impact_ko": "보안 속보로 올라온 고위험 취약점입니다. 방치 시 서버 침투나 중요 정보 유출 위험이 있습니다.",
+      "action_ko": "링크의 최신 패치 버전 또는 임시 차단 조치를 확인해 적용하세요.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "id": "P0-GPZ-2026-12-10-8160",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "frontier-ai-lab",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "Project Zero 게시물 확인",
+      "title": "[Google Project Zero] Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "plain_impact_ko": "구글 Project Zero(AI 보안 연구 포함)에서 공개한 주요 보안 연구/제로데이 공지입니다.",
+      "action_ko": "사용 중인 OS·브라우저·프레임워크 해당 여부를 확인하세요.",
+      "source_name": "Google Project Zero",
+      "source_url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+    },
+    {
+      "id": "CVE-2026-142748",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "iis",
+        "aspnet",
+        "dotnet-framework"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "2026-12-08 Patch Tuesday update",
+      "title": "Microsoft .NET / IIS 무인증 원격 코드 실행 (NemesIIS)",
+      "plain_impact_ko": "로그인 없이 웹 요청 한 번으로 윈도우 웹서버를 통째로 장악당해 랜섬웨어나 채굴기가 심어질 수 있습니다. (실제 대량 악용 중)",
+      "action_ko": "2026년 12월 8일 Microsoft 보안 업데이트를 즉시 적용하세요.",
+      "source_name": "CISA KEV / OpenAI",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+    },
+    {
+      "id": "CVE-2026-145717",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "f5-bigip-apm"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "F5 K000163963 hotfix",
+      "title": "F5 BIG-IP APM 제로데이 원격 코드 실행",
+      "plain_impact_ko": "외부 해커가 방화벽/VPN 장비를 로그인 없이 뚫고 사내 내부망으로 침투할 수 있습니다. (실제 악용 중)",
+      "action_ko": "F5 K000163963 긴급 핫픽스를 즉시 적용하세요.",
+      "source_name": "CISA KEV / F5",
+      "source_url": "https://my.f5.com/manage/s/article/K000163963"
+    },
+    {
+      "id": "CVE-2026-145672",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "PyPI",
+      "packages": [
+        "litellm"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "최신 보안 패치 버전 확인 필수",
+      "title": "LiteLLM Enterprise Proxy 무인증 임의 파일 읽기",
+      "plain_impact_ko": "로그인 없이 서버 내부 파일을 읽어 OpenAI·Anthropic API 마스터 키와 비밀 설정을 통째로 털어갈 수 있습니다.",
+      "action_ko": "LiteLLM을 최신 보안 패치 버전으로 올리고 외부 노출 차단 및 API 키를 교체하세요.",
+      "source_name": "OX Security",
+      "source_url": "https://www.ox.security/ox-radar/cve/CVE-2026-145672/"
+    },
+    {
+      "id": "CVE-2026-126187",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "npm",
+      "packages": [
+        "react-server-dom-webpack",
+        "react-server-dom-parcel",
+        "react-server-dom-turbopack"
+      ],
+      "affected_spec": ">=19.0.0,<19.0.9 || >=19.1.0,<19.1.10 || >=19.2.0,<19.2.9 || ==19.3.0",
+      "fixed_version": "19.0.9 / 19.1.10 / 19.2.9 / 19.3.1",
+      "title": "React Server Components 원격 코드 실행 (Flight RCE)",
+      "plain_impact_ko": "해커가 특수하게 만든 요청을 보내 서버에서 마음대로 코드를 실행하고 서버를 장악할 수 있습니다.",
+      "action_ko": "react-server-dom-* 패키지를 19.0.9, 19.1.10, 19.2.9 또는 19.3.1 이상으로 업데이트하세요.",
+      "source_name": "React / GHSA",
+      "source_url": "https://github.com/advisories/GHSA-xqc2-xf4c-x3h3"
+    },
+    {
+      "id": "GHSA-2464-fhr4-w9xw",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "npm",
+      "packages": [
+        "next"
+      ],
+      "affected_spec": "<15.5.28 || >=16.0.0,<16.4.1",
+      "fixed_version": "15.5.28 / 16.4.1",
+      "title": "Next.js 이미지 최적화 SVG 원격 코드 실행",
+      "plain_impact_ko": "특수하게 만든 SVG 이미지 파일 하나만 사이트에 올려도 서버를 통째로 장악해 고객 DB나 키를 빼갈 수 있습니다.",
+      "action_ko": "next 패키지를 15.5.28 또는 16.4.1 이상으로 업데이트하세요.",
+      "source_name": "Next.js / OSV",
+      "source_url": "https://github.com/advisories/GHSA-2464-fhr4-w9xw"
+    },
+    {
+      "id": "CVE-2026-75604",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "npm",
+      "packages": [
+        "next"
+      ],
+      "affected_spec": ">=13.4.0,<15.5.24 || >=16.0.0,<16.3.3",
+      "fixed_version": "15.5.24 / 16.3.3",
+      "title": "Next.js Windows 서버 경로 탐색 및 원격 코드 실행",
+      "plain_impact_ko": "윈도우 서버에서 Next.js를 돌릴 때 암호화 키를 훔쳐 원격으로 서버를 장악할 수 있습니다.",
+      "action_ko": "next 패키지를 15.5.24 또는 16.3.3 이상으로 업데이트하세요.",
+      "source_name": "Next.js / GHSA",
+      "source_url": "https://github.com/advisories/GHSA-p293-qw3h-jr36"
+    },
+    {
+      "id": "CVE-2026-124827",
+      "recorded_at": "2026-12-11",
+      "severity": "P1",
+      "ecosystem": "PyPI",
+      "packages": [
+        "django"
+      ],
+      "affected_spec": ">=5.2.0,<5.2.20 || >=6.0.0,<6.0.11 || >=6.1.0,<6.1.4",
+      "fixed_version": "5.2.20 / 6.0.11 / 6.1.4",
+      "title": "Django4Shell (GeoDjango RasterField SQL 인젝션 / RCE)",
+      "plain_impact_ko": "GeoDjango 기능을 쓰는 서버에서 공격자가 DB를 마음대로 조회·조작하거나 서버 명령을 실행할 수 있습니다. (OSV 자동 스캐너 미탐지 주의)",
+      "action_ko": "Django를 5.2.20, 6.0.11 또는 6.1.4 이상으로 업데이트하세요.",
+      "source_name": "Django / ENISA EUVD",
+      "source_url": "https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141381"
+    },
+    {
+      "id": "CVE-2026-77932",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "PyPI",
+      "packages": [
+        "dbgpt-app",
+        "dbgpt"
+      ],
+      "affected_spec": "<=0.8.2",
+      "fixed_version": "네트워크 차단 및 인터프리터 비활성화 / 패치 버전 확인",
+      "title": "DB-GPT ReAct 에이전트 무인증 root 원격 코드 실행",
+      "plain_impact_ko": "누구나 로그인 없이 AI 에이전트에게 명령을 내려 서버 root 권한을 뺏고 DB를 통째로 털 수 있습니다. (OSV 자동 스캐너 미탐지 주의)",
+      "action_ko": "외부 네트워크 접근을 즉시 차단하고 code_interpreter/shell_interpreter 도구를 끄세요.",
+      "source_name": "NVD / GHSA",
+      "source_url": "https://github.com/advisories/GHSA-5vjv-vw3m-qpqp"
+    }
+  ]
+}

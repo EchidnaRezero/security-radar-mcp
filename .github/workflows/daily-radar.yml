@@ -1,0 +1,40 @@
+name: Daily Security Radar (09:00 KST)
+
+on:
+  schedule:
+    # 00:00 UTC = 09:00 KST (매일 한국시간 오전 9시)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Run daily security collector
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: uv run security-radar-collect --since-days 2 --notify
+
+      - name: Commit updated watchlist
+        run: |
+          git config user.name "security-radar-bot"
+          git config user.email "security-radar-bot@users.noreply.github.com"
+          git add data/watchlist.json data/WATCHLIST.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(radar): update daily security watchlist ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No new alerts to commit."
+          fi

@@ -1,0 +1,53 @@
+{
+  "core_stacks": {
+    "python_ai": [
+      "python",
+      "torch",
+      "pytorch",
+      "triton",
+      "cuda",
+      "transformers",
+      "diffusers",
+      "accelerate",
+      "huggingface-hub",
+      "huggingface_hub",
+      "sglang",
+      "vllm",
+      "litellm",
+      "langchain",
+      "langchain-core",
+      "dbgpt",
+      "dbgpt-app",
+      "mcp",
+      "fastapi",
+      "django"
+    ],
+    "web_jsts": [
+      "node",
+      "nodejs",
+      "react",
+      "react-dom",
+      "react-server-dom-webpack",
+      "react-server-dom-parcel",
+      "react-server-dom-turbopack",
+      "next",
+      "svelte",
+      "@sveltejs/kit",
+      "vite",
+      "typescript",
+      "npm",
+      "pnpm"
+    ]
+  },
+  "feeds": {
+    "cisa_kev": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "bleepingcomputer_rss": "https://www.bleepingcomputer.com/feed/",
+    "project_zero_rss": "https://projectzero.google/feed.xml",
+    "anthropic_cvd_ledger": "https://red.anthropic.com/2026/cvd/ledger.json",
+    "enisa_euvd_critical": "https://euvdservices.enisa.europa.eu/api/criticalvulnerabilities"
+  },
+  "thresholds": {
+    "p0_min_cvss": 9.0,
+    "p1_min_cvss_core_stack": 7.5
+  }
+}
