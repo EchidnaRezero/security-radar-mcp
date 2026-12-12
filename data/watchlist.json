@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-11T15:47:15Z",
+  "updated_at": "2026-12-12T04:06:19Z",
   "items": [
+    {
+      "id": "CVE-2026-140097",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "infra",
+      "packages": [
+        "vite"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "벤더 패치 (~2026-12-14)",
+      "title": "Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
+      "plain_impact_ko": "지금 해커들이 실제로 공격에 악용 중인 치명적 보안 구멍입니다(Vite Improper Encoding or Escaping of Output Vulnerability). 방치하면 서버 장악·정보 유출 피해로 직결될 수 있습니다.",
+      "action_ko": "벤더 공식 보안 패치를 즉시 적용하세요. (미국 CISA 긴급 마감일: 2026-12-14)",
+      "source_name": "CISA KEV",
+      "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-140097"
+    },
+    {
+      "id": "NEWS-2026-12-11-91982",
+      "recorded_at": "2026-12-11",
+      "severity": "P1",
+      "ecosystem": "news",
+      "packages": [
+        "python"
+      ],
+      "affected_spec": "*",
+      "fixed_version": "기사 및 벤더 공식 공지 확인",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "plain_impact_ko": "보안 속보로 올라온 고위험 취약점입니다. 주요 스택(python) 관련 이슈로, 방치 시 서버 침투나 중요 정보 유출 위험이 있습니다.",
+      "action_ko": "링크의 최신 패치 버전 또는 임시 차단 조치를 확인해 적용하세요.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    },
+    {
+      "id": "NEWS-2026-12-11-53834",
+      "recorded_at": "2026-12-11",
+      "severity": "P0",
+      "ecosystem": "news",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "기사 및 벤더 공식 공지 확인",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "plain_impact_ko": "보안 속보로 올라온 고위험 취약점입니다. 방치 시 서버 침투나 중요 정보 유출 위험이 있습니다.",
+      "action_ko": "링크의 최신 패치 버전 또는 임시 차단 조치를 확인해 적용하세요.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "id": "NEWS-2026-12-10-51422",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "news",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "기사 및 벤더 공식 공지 확인",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "plain_impact_ko": "보안 속보로 올라온 고위험 취약점입니다. 방치 시 서버 침투나 중요 정보 유출 위험이 있습니다.",
+      "action_ko": "링크의 최신 패치 버전 또는 임시 차단 조치를 확인해 적용하세요.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "id": "P0-GPZ-2026-12-10-7535",
+      "recorded_at": "2026-12-10",
+      "severity": "P0",
+      "ecosystem": "frontier-ai-lab",
+      "packages": [],
+      "affected_spec": "*",
+      "fixed_version": "Project Zero 게시물 확인",
+      "title": "[Google Project Zero] Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "plain_impact_ko": "구글 Project Zero(AI 보안 연구 포함)에서 공개한 주요 보안 연구/제로데이 공지입니다.",
+      "action_ko": "사용 중인 OS·브라우저·프레임워크 해당 여부를 확인하세요.",
+      "source_name": "Google Project Zero",
+      "source_url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+    },
     {
       "id": "CVE-2026-136858",
       "recorded_at": "2026-12-10",
